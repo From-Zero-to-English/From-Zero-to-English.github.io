@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Parkers — Free Anki Flashcards | From Zero to English</title>
+  <meta name="description" content="Download free 1-click Anki flashcards (.apkg) for The Parkers English-learning 2D anime. 18 languages, native American audio, IPA pronunciation focus, and anime scene frames." />
+  <style>
+    :root {
+      --bg-top: #FDF6E9;
+      --bg-bot: #F6E8CE;
+      --card: #FFFDF9;
+      --border: #E6D3B5;
+      --ink: #36251B;
+      --muted: #7A6252;
+      --accent: #4A7BA7;
+      --gold: #E09C2D;
+      --sage: #5C946C;
+      --terra: #D46A4E;
+      --red: #CC342B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 26px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(24px, 3.6vw, 36px);
+      letter-spacing: -0.4px;
+    }
+    .brand p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .yt-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #CC342B;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(204, 52, 43, 0.25);
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .yt-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(204, 52, 43, 0.32);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 16px 20px;
+      margin-bottom: 26px;
+      box-shadow: 0 6px 20px rgba(130, 100, 70, 0.08);
+    }
+    .lang-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .lang-box label {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .lang-box select {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--bg-top);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 14px;
+      cursor: pointer;
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      border: 2px solid var(--border);
+      background: var(--bg-top);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all .15s ease;
+    }
+    .pill.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 24px rgba(130, 100, 70, 0.1);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(130, 100, 70, 0.16);
+    }
+    .card.highlight {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(224, 156, 45, 0.35), 0 14px 30px rgba(130, 100, 70, 0.18);
+    }
+    .thumb-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #EADBC4;
+    }
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .card-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .level-badge {
+      color: #fff;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .ep-badge {
+      background: #F2E4CE;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .card h2 {
+      margin: 2px 0 8px;
+      font-size: 21px;
+      line-height: 1.25;
+    }
+    .words {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 6px 0 18px;
+    }
+    .word-chip {
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--bg-top);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 3px 9px;
+      border-radius: 8px;
+    }
+    .dl-btn {
+      margin-top: auto;
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 13px 16px;
+      border-radius: 14px;
+      transition: filter .15s ease, transform .15s ease;
+    }
+    .dl-btn:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+    .howto {
+      margin-top: 40px;
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 24px 26px;
+    }
+    .howto h3 {
+      margin: 0 0 14px;
+      font-size: 20px;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .step {
+      background: var(--bg-top);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .step strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+    footer {
+      margin-top: 34px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: var(--accent); font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>The Parkers — Free Anki Flashcards</h1>
+        <p>1-click .apkg decks with anime scenes, ELSA-style IPA pronunciation focus, and dual-voice American audio.</p>
+      </div>
+      <a class="yt-btn" id="ytLink" href="https://www.youtube.com/@From-Zero-to-English" target="_blank" rel="noopener">
+        ▶ Watch on YouTube (@From-Zero-to-English)
+      </a>
+    </header>
+
+    <section class="controls">
+      <div class="lang-box">
+        <label for="langSelect">Your translation language:</label>
+        <select id="langSelect"></select>
+      </div>
+      <div class="filters" id="levelFilters">
+        <button class="pill active" data-level="ALL">All Levels</button>
+        <button class="pill" data-level="A0-A1">A0→A1</button>
+        <button class="pill" data-level="A1-A2">A1→A2</button>
+        <button class="pill" data-level="A2-B1">A2→B1</button>
+        <button class="pill" data-level="B1-B2">B1→B2</button>
+      </div>
+    </section>
+
+    <main class="grid" id="grid"></main>
+
+    <section class="howto">
+      <h3>How to import into Anki (10 seconds)</h3>
+      <div class="steps">
+        <div class="step">
+          <strong>1. Choose your language</strong>
+          Select your native language above (or English-only) and download the <code>.apkg</code> file for any episode.
+        </div>
+        <div class="step">
+          <strong>2. Open in Anki</strong>
+          Double-click the <code>.apkg</code> file on Windows/Mac, or tap it on Android (AnkiDroid) / iOS (AnkiMobile).
+        </div>
+        <div class="step">
+          <strong>3. Listen &amp; Repeat</strong>
+          Each card plays the word aloud on the front (with IPA &amp; red focus sounds) and the spoken explanation + translation on the back.
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Created for <a href="https://www.youtube.com/@From-Zero-to-English" target="_blank" rel="noopener">From Zero to English</a> • Free for personal English practice.
+    </footer>
+  </div>
+
+  <script>
+    let DATA = null;
+    let currentLang = 'en';
+    let currentLevel = 'ALL';
+
+    function detectDefaultLang(options) {
+      const saved = localStorage.getItem('parkers_anki_lang');
+      const codes = new Set(options.map(o => o.code));
+      if (saved && codes.has(saved)) return saved;
+      const nav = (navigator.language || 'en').toLowerCase().split('-')[0];
+      if (codes.has(nav)) return nav;
+      return 'en';
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('grid');
+      const hashId = (location.hash || '').replace(/^#/, '');
+      const list = DATA.episodes.filter(ep => currentLevel === 'ALL' || ep.level === currentLevel);
+      if (!list.length) {
+        grid.innerHTML = '<p style="color:#7A6252;font-weight:600;">No episodes in this level yet — coming soon!</p>';
+        return;
+      }
+      grid.innerHTML = list.map(ep => {
+        const deckUrl = ep.decks[currentLang] || ep.decks.en;
+        const langObj = DATA.languages.find(l => l.code === currentLang);
+        const langShort = currentLang.toUpperCase();
+        const isHash = hashId && hashId === ep.anchor;
+        const chips = ep.words.slice(0, 6).map(w => `<span class="word-chip">${w}</span>`).join('');
+        const extra = ep.words.length > 6 ? `<span class="word-chip">+${ep.words.length - 6} more</span>` : '';
+        return `
+          <article class="card ${isHash ? 'highlight' : ''}" id="${ep.anchor}">
+            <div class="thumb-wrap">
+              <img src="${ep.thumb}" alt="${ep.title_en}" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="badges">
+                <span class="level-badge" style="background:${ep.level_color}">${ep.level_badge}</span>
+                <span class="ep-badge">Ep. ${String(ep.episode_number).padStart(2, '0')} • ${ep.words.length} cards</span>
+              </div>
+              <h2>${ep.title_en}</h2>
+              <div class="words">${chips}${extra}</div>
+              <a class="dl-btn" style="background:${ep.level_color}" href="${deckUrl}" download>
+                ⬇ Download Anki Deck (${langShort})
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      if (hashId) {
+        const target = document.getElementById(hashId);
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
+    async function init() {
+      const res = await fetch('episodes.json?v=' + Date.now());
+      DATA = await res.json();
+      const sel = document.getElementById('langSelect');
+      currentLang = detectDefaultLang(DATA.languages);
+      sel.innerHTML = DATA.languages.map(l =>
+        `<option value="${l.code}" ${l.code === currentLang ? 'selected' : ''}>${l.label}</option>`
+      ).join('');
+      sel.addEventListener('change', e => {
+        currentLang = e.target.value;
+        localStorage.setItem('parkers_anki_lang', currentLang);
+        renderGrid();
+      });
+
+      document.querySelectorAll('#levelFilters .pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#levelFilters .pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentLevel = btn.dataset.level;
+          renderGrid();
+        });
+      });
+
+      window.addEventListener('hashchange', renderGrid);
+      renderGrid();
+    }
+    init();
+  </script>
+</body>
+</html>

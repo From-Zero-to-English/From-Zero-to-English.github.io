@@ -1,0 +1,248 @@
+{
+  "channel_name": "From Zero to English",
+  "youtube_url": "https://www.youtube.com/@From-Zero-to-English",
+  "languages": [
+    {
+      "code": "en",
+      "label": "English (EN-only)"
+    },
+    {
+      "code": "uk",
+      "label": "Українська (Ukrainian)"
+    },
+    {
+      "code": "es",
+      "label": "Español (Spanish)"
+    },
+    {
+      "code": "pl",
+      "label": "Polski (Polish)"
+    },
+    {
+      "code": "de",
+      "label": "Deutsch (German)"
+    },
+    {
+      "code": "fr",
+      "label": "Français (French)"
+    },
+    {
+      "code": "it",
+      "label": "Italiano (Italian)"
+    },
+    {
+      "code": "pt",
+      "label": "Português (Portuguese)"
+    },
+    {
+      "code": "ja",
+      "label": "日本語 (Japanese)"
+    },
+    {
+      "code": "ko",
+      "label": "한국어 (Korean)"
+    },
+    {
+      "code": "kk",
+      "label": "Қазақша (Kazakh)"
+    },
+    {
+      "code": "ro",
+      "label": "Română (Romanian)"
+    },
+    {
+      "code": "bg",
+      "label": "Български (Bulgarian)"
+    },
+    {
+      "code": "cs",
+      "label": "Čeština (Czech)"
+    },
+    {
+      "code": "et",
+      "label": "Eesti (Estonian)"
+    },
+    {
+      "code": "lt",
+      "label": "Lietuvių (Lithuanian)"
+    },
+    {
+      "code": "lv",
+      "label": "Latviešu (Latvian)"
+    },
+    {
+      "code": "tt",
+      "label": "Татарча (Tatar)"
+    }
+  ],
+  "episodes": [
+    {
+      "anchor": "a0-a1-ep01",
+      "episode_id": "ep001_hot_coffee",
+      "level": "A0-A1",
+      "level_order": 1,
+      "level_badge": "A0→A1",
+      "level_color": "#4A7BA7",
+      "episode_number": 1,
+      "title_en": "Hot Coffee!",
+      "thumb": "thumbs/a0_a1_ep01.jpg",
+      "words": [
+        "Good morning",
+        "Wait",
+        "Stop",
+        "Hot / Very hot",
+        "Too hot",
+        "Cold",
+        "Milk",
+        "Here / For you",
+        "Thank you"
+      ],
+      "decks": {
+        "bg": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_BG.apkg",
+        "cs": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_CS.apkg",
+        "de": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_DE.apkg",
+        "en": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_EN.apkg",
+        "es": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_ES.apkg",
+        "et": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_ET.apkg",
+        "fr": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_FR.apkg",
+        "it": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_IT.apkg",
+        "ja": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_JA.apkg",
+        "kk": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_KK.apkg",
+        "ko": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_KO.apkg",
+        "lt": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_LT.apkg",
+        "lv": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_LV.apkg",
+        "pl": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_PL.apkg",
+        "pt": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_PT.apkg",
+        "ro": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_RO.apkg",
+        "tt": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_TT.apkg",
+        "uk": "decks/a0_a1/ep01/TheParkers_A0-A1_Ep01_UK.apkg"
+      }
+    },
+    {
+      "anchor": "a0-a1-ep02",
+      "episode_id": "ep002_where_are_my_keys",
+      "level": "A0-A1",
+      "level_order": 1,
+      "level_badge": "A0→A1",
+      "level_color": "#4A7BA7",
+      "episode_number": 2,
+      "title_en": "Where Are My Keys?",
+      "thumb": "thumbs/a0_a1_ep02.jpg",
+      "words": [
+        "Where",
+        "Keys",
+        "Look",
+        "Here / There",
+        "On",
+        "Under",
+        "Sorry",
+        "Let's go"
+      ],
+      "decks": {
+        "bg": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_BG.apkg",
+        "cs": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_CS.apkg",
+        "de": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_DE.apkg",
+        "en": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_EN.apkg",
+        "es": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_ES.apkg",
+        "et": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_ET.apkg",
+        "fr": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_FR.apkg",
+        "it": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_IT.apkg",
+        "ja": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_JA.apkg",
+        "kk": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_KK.apkg",
+        "ko": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_KO.apkg",
+        "lt": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_LT.apkg",
+        "lv": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_LV.apkg",
+        "pl": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_PL.apkg",
+        "pt": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_PT.apkg",
+        "ro": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_RO.apkg",
+        "tt": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_TT.apkg",
+        "uk": "decks/a0_a1/ep02/TheParkers_A0-A1_Ep02_UK.apkg"
+      }
+    },
+    {
+      "anchor": "a1-a2-ep01",
+      "episode_id": "ep001_weekend_plans",
+      "level": "A1-A2",
+      "level_order": 2,
+      "level_badge": "A1→A2",
+      "level_color": "#D49022",
+      "episode_number": 1,
+      "title_en": "Weekend Plans!",
+      "thumb": "thumbs/a1_a2_ep01.jpg",
+      "words": [
+        "Sounds awesome",
+        "Pack",
+        "Snacks",
+        "Make sure",
+        "Check this out",
+        "Storm",
+        "Instead of",
+        "Cozy",
+        "Pick / Board game"
+      ],
+      "decks": {
+        "bg": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_BG.apkg",
+        "cs": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_CS.apkg",
+        "de": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_DE.apkg",
+        "en": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_EN.apkg",
+        "es": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_ES.apkg",
+        "et": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_ET.apkg",
+        "fr": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_FR.apkg",
+        "it": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_IT.apkg",
+        "ja": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_JA.apkg",
+        "kk": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_KK.apkg",
+        "ko": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_KO.apkg",
+        "lt": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_LT.apkg",
+        "lv": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_LV.apkg",
+        "pl": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_PL.apkg",
+        "pt": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_PT.apkg",
+        "ro": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_RO.apkg",
+        "tt": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_TT.apkg",
+        "uk": "decks/a1_a2/ep01/TheParkers_A1-A2_Ep01_UK.apkg"
+      }
+    },
+    {
+      "anchor": "a2-b1-ep01",
+      "episode_id": "ep001_no_wonder_its_slow",
+      "level": "A2-B1",
+      "level_order": 3,
+      "level_badge": "A2→B1",
+      "level_color": "#5C946C",
+      "episode_number": 1,
+      "title_en": "No Wonder It's Slow!",
+      "thumb": "thumbs/a2_b1_ep01.jpg",
+      "words": [
+        "Running slowly",
+        "Figure out",
+        "Frustrating",
+        "Hold on",
+        "No wonder",
+        "To be honest",
+        "I get it",
+        "Barely handle",
+        "Makes sense",
+        "Back up / Deal with"
+      ],
+      "decks": {
+        "bg": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_BG.apkg",
+        "cs": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_CS.apkg",
+        "de": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_DE.apkg",
+        "en": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_EN.apkg",
+        "es": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_ES.apkg",
+        "et": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_ET.apkg",
+        "fr": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_FR.apkg",
+        "it": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_IT.apkg",
+        "ja": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_JA.apkg",
+        "kk": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_KK.apkg",
+        "ko": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_KO.apkg",
+        "lt": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_LT.apkg",
+        "lv": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_LV.apkg",
+        "pl": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_PL.apkg",
+        "pt": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_PT.apkg",
+        "ro": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_RO.apkg",
+        "tt": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_TT.apkg",
+        "uk": "decks/a2_b1/ep01/TheParkers_A2-B1_Ep01_UK.apkg"
+      }
+    }
+  ]
+}
