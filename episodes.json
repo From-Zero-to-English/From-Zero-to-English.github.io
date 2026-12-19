@@ -247,6 +247,49 @@
         "tt": "The%20Parkers/A2-B1/ep001_no_wonder_its_slow/TheParkers_A2-B1_Ep01_TT.apkg",
         "uk": "The%20Parkers/A2-B1/ep001_no_wonder_its_slow/TheParkers_A2-B1_Ep01_UK.apkg"
       }
+    },
+    {
+      "anchor": "b1-b2-ep01",
+      "series": "The Parkers",
+      "episode_id": "ep001_having_second_thoughts",
+      "level": "B1-B2",
+      "level_order": 4,
+      "level_badge": "B1→B2",
+      "level_color": "#D46A4E",
+      "episode_number": 1,
+      "title_en": "Having Second Thoughts",
+      "thumb": "thumbs/b1_b2_ep01.jpg",
+      "words": [
+        "Having second thoughts",
+        "A no-brainer",
+        "Overcommitted",
+        "Bite off more than you can chew",
+        "See where you're coming from",
+        "Weigh the pros and cons",
+        "Burn out",
+        "Bring it up / Push it back",
+        "Turn out"
+      ],
+      "decks": {
+        "bg": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_BG.apkg",
+        "cs": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_CS.apkg",
+        "de": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_DE.apkg",
+        "en": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_EN.apkg",
+        "es": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_ES.apkg",
+        "et": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_ET.apkg",
+        "fr": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_FR.apkg",
+        "it": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_IT.apkg",
+        "ja": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_JA.apkg",
+        "kk": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_KK.apkg",
+        "ko": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_KO.apkg",
+        "lt": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_LT.apkg",
+        "lv": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_LV.apkg",
+        "pl": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_PL.apkg",
+        "pt": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_PT.apkg",
+        "ro": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_RO.apkg",
+        "tt": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_TT.apkg",
+        "uk": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_UK.apkg"
+      }
     }
   ]
 }
