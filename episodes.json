@@ -205,6 +205,48 @@
       }
     },
     {
+      "anchor": "a1-a2-ep02",
+      "series": "The Parkers",
+      "episode_id": "ep002_shopping_list",
+      "level": "A1-A2",
+      "level_order": 2,
+      "level_badge": "A1→A2",
+      "level_color": "#D49022",
+      "episode_number": 2,
+      "title_en": "The Shopping List",
+      "thumb": "thumbs/a1_a2_ep02.jpg",
+      "words": [
+        "Shopping list",
+        "Forgot",
+        "Remember",
+        "Cart",
+        "Expensive",
+        "Cheap",
+        "Some / Any",
+        "I'm not sure"
+      ],
+      "decks": {
+        "bg": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_BG.apkg",
+        "cs": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_CS.apkg",
+        "de": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_DE.apkg",
+        "en": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_EN.apkg",
+        "es": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_ES.apkg",
+        "et": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_ET.apkg",
+        "fr": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_FR.apkg",
+        "it": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_IT.apkg",
+        "ja": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_JA.apkg",
+        "kk": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_KK.apkg",
+        "ko": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_KO.apkg",
+        "lt": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_LT.apkg",
+        "lv": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_LV.apkg",
+        "pl": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_PL.apkg",
+        "pt": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_PT.apkg",
+        "ro": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_RO.apkg",
+        "tt": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_TT.apkg",
+        "uk": "The%20Parkers/A1-A2/ep002_shopping_list/TheParkers_A1-A2_Ep02_UK.apkg"
+      }
+    },
+    {
       "anchor": "a2-b1-ep01",
       "series": "The Parkers",
       "episode_id": "ep001_no_wonder_its_slow",
