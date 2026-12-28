@@ -247,6 +247,47 @@
       }
     },
     {
+      "anchor": "a1-a2-ep03",
+      "series": "The Parkers",
+      "episode_id": "ep003_clean_up_this_mess",
+      "level": "A1-A2",
+      "level_order": 2,
+      "level_badge": "A1→A2",
+      "level_color": "#D49022",
+      "episode_number": 3,
+      "title_en": "Clean Up This Mess!",
+      "thumb": "thumbs/a1_a2_ep03.jpg",
+      "words": [
+        "mess",
+        "clean up",
+        "pick up",
+        "put away",
+        "already",
+        "before",
+        "behind"
+      ],
+      "decks": {
+        "bg": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_BG.apkg",
+        "cs": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_CS.apkg",
+        "de": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_DE.apkg",
+        "en": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_EN.apkg",
+        "es": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_ES.apkg",
+        "et": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_ET.apkg",
+        "fr": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_FR.apkg",
+        "it": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_IT.apkg",
+        "ja": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_JA.apkg",
+        "kk": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_KK.apkg",
+        "ko": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_KO.apkg",
+        "lt": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_LT.apkg",
+        "lv": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_LV.apkg",
+        "pl": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_PL.apkg",
+        "pt": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_PT.apkg",
+        "ro": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_RO.apkg",
+        "tt": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_TT.apkg",
+        "uk": "The%20Parkers/A1-A2/ep003_clean_up_this_mess/TheParkers_A1-A2_Ep03_UK.apkg"
+      }
+    },
+    {
       "anchor": "a2-b1-ep01",
       "series": "The Parkers",
       "episode_id": "ep001_no_wonder_its_slow",
