@@ -461,13 +461,14 @@
         "promo": "Короткі речення про звичайне життя, які звучать різними американськими голосами. Для кожного значення слова є три речення, і вони чергуються за днями. Тож ти вчишся розуміти слово, а не запам'ятовуєш одну картку.",
         "why": "Щоб розуміти просту англійську без субтитрів і швидко знайти слова, які ти ще не вловлюєш на слух.",
         "how": [
-          "Послухай речення. Тексту на лицьовому боці немає, а кнопка ▶ повторює звук.",
+          "Послухай речення. Тексту на лицьовому боці спершу немає, а кнопка ▶ повторює звук.",
           "Повтори речення вголос і спробуй зрозуміти зміст.",
-          "Переверни картку: там текст, переклад і виділене слово. Кнопка «Інше речення» дасть ще два приклади.",
+          "Не можеш розчути? Кнопка «Підказка: текст речення» покаже його англійською, ще без перекладу.",
+          "Переверни картку: там текст, переклад, виділене слово, а де треба, й коротке пояснення. Кнопка «Інше речення» дасть ще два приклади.",
           "Усе зрозуміло? Тисни «Добре» або «Легко». Щось пропущено? Тисни «Знову».",
           "Почни з 10–15 нових карток на день."
         ],
-        "note": "Переклад українською. Голоси синтезовані. Перевірено на AnkiDroid."
+        "note": "Переклад і пояснення українською. Голоси синтезовані. Перевірено на AnkiDroid. Уже вчишся за старою версією? Зроби резервну копію, а під час імпорту ввімкни «Merge notetypes» і вибери «Update notes: Always»: картки оновляться, а прогрес збережеться."
       },
       "en": {
         "name": "Sentence Listening",
@@ -475,13 +476,14 @@
         "promo": "Short everyday sentences in different American voices. Every word meaning has three sentences that take turns from day to day, so you learn to understand the word instead of memorizing one card.",
         "why": "To understand simple English without subtitles and quickly find the words you don't catch by ear yet.",
         "how": [
-          "Listen to the sentence. There is no text on the front; the ▶ button plays it again.",
+          "Listen to the sentence. The front shows no text at first; the ▶ button plays it again.",
           "Repeat it aloud and try to understand the meaning.",
-          "Flip the card to see the text, the translation and the key word. The «Інше речення» (another sentence) button gives two more examples.",
+          "Can't make it out? The «Підказка: текст речення» (hint) button shows the English sentence, still without the translation.",
+          "Flip the card to see the text, the translation, the key word and, where it helps, a short usage note. The «Інше речення» (another sentence) button gives two more examples.",
           "Got it all? Press Good or Easy. Missed something? Press Again.",
           "Start with 10–15 new cards a day."
         ],
-        "note": "Card translations are in Ukrainian only. The voices are synthesized. Tested on AnkiDroid."
+        "note": "Card translations and notes are in Ukrainian only. The voices are synthesized. Tested on AnkiDroid. Already studying an older version? Make a backup, then turn on “Merge notetypes” and choose “Update notes: Always” when you import: the cards update and your progress stays."
       }
     }
   ]
