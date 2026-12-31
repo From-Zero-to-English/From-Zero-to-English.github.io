@@ -417,5 +417,72 @@
         "uk": "The%20Parkers/B1-B2/ep001_having_second_thoughts/TheParkers_B1-B2_Ep01_UK.apkg"
       }
     }
+  ],
+  "level_section": {
+    "uk": {
+      "title": "Великі колоди",
+      "intro": "Увесь словник рівня в одній колоді. Перевір, що ти вже знаєш, і довчи лише прогалини.",
+      "why": "Для чого ця колода",
+      "how": "Як користуватися",
+      "download": "Завантажити колоду",
+      "cards": "Карток",
+      "sentences": "Речень",
+      "voices": "Голосів",
+      "mb": "МБ",
+      "episodes": "Колоди до серій"
+    },
+    "en": {
+      "title": "Big Decks",
+      "intro": "The whole vocabulary of a level in one deck. Check what you already know and learn only the gaps.",
+      "why": "What this deck is for",
+      "how": "How to use it",
+      "download": "Download the deck",
+      "cards": "Cards",
+      "sentences": "Sentences",
+      "voices": "Voices",
+      "mb": "MB",
+      "episodes": "Episode Decks"
+    }
+  },
+  "level_decks": [
+    {
+      "anchor": "big-a0-a1-sentences",
+      "level": "A0-A1",
+      "level_badge": "A0→A1",
+      "level_color": "#4A7BA7",
+      "cards": 861,
+      "sentences": 2583,
+      "voices": 8,
+      "size_mb": 68,
+      "url": "https://github.com/From-Zero-to-English/From-Zero-to-English.github.io/releases/download/level-decks/TheParkers_A0-A1_sentences_UK.apkg",
+      "uk": {
+        "name": "Речення на слух",
+        "tagline": "Ти знаєш ці слова на папері. А на слух?",
+        "promo": "Короткі речення про звичайне життя, які звучать різними американськими голосами. Для кожного значення слова є три речення, і вони чергуються за днями. Тож ти вчишся розуміти слово, а не запам'ятовуєш одну картку.",
+        "why": "Щоб розуміти просту англійську без субтитрів і швидко знайти слова, які ти ще не вловлюєш на слух.",
+        "how": [
+          "Послухай речення. Тексту на лицьовому боці немає, а кнопка ▶ повторює звук.",
+          "Повтори речення вголос і спробуй зрозуміти зміст.",
+          "Переверни картку: там текст, переклад і виділене слово. Кнопка «Інше речення» дасть ще два приклади.",
+          "Усе зрозуміло? Тисни «Добре» або «Легко». Щось пропущено? Тисни «Знову».",
+          "Почни з 10–15 нових карток на день."
+        ],
+        "note": "Переклад українською. Голоси синтезовані. Перевірено на AnkiDroid."
+      },
+      "en": {
+        "name": "Sentence Listening",
+        "tagline": "You know these words on paper. Can you hear them?",
+        "promo": "Short everyday sentences in different American voices. Every word meaning has three sentences that take turns from day to day, so you learn to understand the word instead of memorizing one card.",
+        "why": "To understand simple English without subtitles and quickly find the words you don't catch by ear yet.",
+        "how": [
+          "Listen to the sentence. There is no text on the front; the ▶ button plays it again.",
+          "Repeat it aloud and try to understand the meaning.",
+          "Flip the card to see the text, the translation and the key word. The «Інше речення» (another sentence) button gives two more examples.",
+          "Got it all? Press Good or Easy. Missed something? Press Again.",
+          "Start with 10–15 new cards a day."
+        ],
+        "note": "Card translations are in Ukrainian only. The voices are synthesized. Tested on AnkiDroid."
+      }
+    }
   ]
 }

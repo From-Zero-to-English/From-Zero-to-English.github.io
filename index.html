@@ -221,6 +221,27 @@
       filter: brightness(1.06);
       transform: translateY(-1px);
     }
+    .big-decks { margin-bottom: 34px; }
+    .section-title { margin: 0 0 6px; font-size: 25px; }
+    .section-intro { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+    .big-deck {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(130, 100, 70, 0.1);
+    }
+    .big-deck.highlight { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(224, 156, 45, 0.35); }
+    .big-deck h3 { margin: 4px 0; font-size: 24px; }
+    .big-deck h4 { margin: 0 0 8px; font-size: 16px; }
+    .big-deck .tagline { margin: 0 0 10px; font-size: 18px; font-weight: 700; color: var(--red); }
+    .big-deck p, .big-deck li { font-size: 15px; line-height: 1.5; }
+    .big-deck p { margin: 0 0 12px; }
+    .big-deck ol { margin: 0; padding-left: 20px; }
+    .big-deck li { margin-bottom: 6px; }
+    .big-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px 32px; margin-bottom: 18px; }
+    .big-deck .note { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
     .howto {
       margin-top: 40px;
       background: var(--card);
@@ -285,6 +306,9 @@
       </div>
     </section>
 
+    <section class="big-decks" id="bigDecks" hidden></section>
+
+    <h2 class="section-title" id="episodesTitle">Episode Decks</h2>
     <main class="grid" id="grid"></main>
 
     <section class="howto">
@@ -300,7 +324,7 @@
         </div>
         <div class="step">
           <strong>3. Listen &amp; Repeat</strong>
-          Each card plays the word aloud on the front (with IPA &amp; red focus sounds) and the spoken explanation + translation on the back.
+          Each episode card plays the word aloud on the front (with IPA &amp; red focus sounds) and the spoken explanation + translation on the back.
         </div>
       </div>
     </section>
@@ -324,7 +348,35 @@
       return 'en';
     }
 
+    function renderLevelDecks() {
+      const box = document.getElementById('bigDecks');
+      const ui = DATA.level_section[currentLang] || DATA.level_section.en;
+      document.getElementById('episodesTitle').textContent = ui.episodes;
+      const hashId = (location.hash || '').replace(/^#/, '');
+      const list = DATA.level_decks.filter(d => currentLevel === 'ALL' || d.level === currentLevel);
+      box.hidden = !list.length;
+      box.innerHTML = `<h2 class="section-title">${ui.title}</h2><p class="section-intro">${ui.intro}</p>` + list.map(d => {
+        const t = d[currentLang] || d.en;
+        return `
+          <article class="big-deck ${hashId === d.anchor ? 'highlight' : ''}" id="${d.anchor}">
+            <div class="badges">
+              <span class="level-badge" style="background:${d.level_color}">${d.level_badge}</span>
+              <span class="ep-badge">${ui.cards}: ${d.cards} • ${ui.sentences}: ${d.sentences} • ${ui.voices}: ${d.voices}</span>
+            </div>
+            <h3>${t.name}</h3>
+            <p class="tagline">${t.tagline}</p>
+            <div class="big-cols">
+              <div><p>${t.promo}</p><h4>${ui.why}</h4><p>${t.why}</p></div>
+              <div><h4>${ui.how}</h4><ol>${t.how.map(s => `<li>${s}</li>`).join('')}</ol></div>
+            </div>
+            <a class="dl-btn" style="background:${d.level_color}" href="${d.url}" download>⬇ ${ui.download} (${d.size_mb} ${ui.mb})</a>
+            <p class="note">${t.note}</p>
+          </article>`;
+      }).join('');
+    }
+
     function renderGrid() {
+      renderLevelDecks();
       const grid = document.getElementById('grid');
       const hashId = (location.hash || '').replace(/^#/, '');
       const list = DATA.episodes.filter(ep => currentLevel === 'ALL' || ep.level === currentLevel);
